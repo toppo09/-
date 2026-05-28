@@ -1,0 +1,8 @@
+{
+  "name": "MEDISIS Dashboard",
+  "description": "Established following past medical accidents with the primary purpose of pre-emptively preventing hospital-wide clinical errors. Powered by MEDISIS AI to safeguard patients.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
